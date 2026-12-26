@@ -37,7 +37,7 @@ Python 3.10 or newer. The library has no third-party dependencies. Only the
 `subscriptions` command needs boto3, which is an optional extra.
 
 ```
-git clone <this repository>
+git clone https://github.com/j-guillot/aws-marketplace-saas-checks.git
 cd aws-marketplace-saas-checks
 pip install ".[aws]"     # library, CLI and boto3
 pip install .            # library and CLI without boto3
